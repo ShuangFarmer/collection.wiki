@@ -1,5 +1,7 @@
 - 写作
   - [何伟：通往写作的路径](HeWeiOnWriting)
   - [刘宇昆](KenLiu)
+- 故事
+  - [Pixar in a Box：the art of storytelling](https://www.khanacademy.org/partner-content/pixar/storytelling)
 - 认真生活
   - [杨杰：「拼娘」时代](YangJieOnFamilyEducation)
