@@ -6,3 +6,9 @@
 - [作出决定就是取得进展](ReworkDecision)
 - [退出的理由](ReworkQuit)
 - [速战速决](ReworkBeQuick)
+
+
+
+## changelog
+
+- 171002 创建
