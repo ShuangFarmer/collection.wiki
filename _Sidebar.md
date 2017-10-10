@@ -1,6 +1,7 @@
 - 写作
   - [何伟：通往写作的路径](HeWeiOnWriting)
   - [刘宇昆](KenLiu)
+  - [李翊云: 写作的两种野心](YiyunLiOnWriting)
 - 故事
   - [Pixar in a Box：the art of storytelling](https://www.khanacademy.org/partner-content/pixar/storytelling)
 - 认真生活
