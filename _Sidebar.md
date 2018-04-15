@@ -2,6 +2,8 @@
   - [何伟：通往写作的路径](HeWeiOnWriting)
   - [刘宇昆](KenLiu)
   - [李翊云: 写作的两种野心](YiyunLiOnWriting)
+  - 王敖
+    - [L1. 如何进入诗歌最基本的层面？](WangAoL1)
 - 故事
   - [Pixar in a Box：the art of storytelling](https://www.khanacademy.org/partner-content/pixar/storytelling)
 - 认真生活
