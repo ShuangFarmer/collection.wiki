@@ -2,6 +2,7 @@
   - [何伟：通往写作的路径](HeWeiOnWriting)
   - [刘宇昆](KenLiu)
   - [李翊云: 写作的两种野心](YiyunLiOnWriting)
+  - [汪曾祺：沈从文先生在西南联大](WangZengqi.md)
   - 张怡微
     - [写作课的秘密](ZhangYiweiCreativeWritingClass)
     - [故事开始了](ZhangYiweiCreativeWritingClass2)
