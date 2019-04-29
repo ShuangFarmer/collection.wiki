@@ -10,12 +10,17 @@
   - 王敖
     - [L1. 如何进入诗歌最基本的层面？](WangAoL1)
   - [刘敏(熊阿姨)：记者的能力是如何学习和培养的](LiuMin-OnReporter)
-  - l
+  
+  
 - 故事
+  
   - [Pixar in a Box：the art of storytelling](https://www.khanacademy.org/partner-content/pixar/storytelling)
 - 认真生活
+  
   - [杨杰：「拼娘」时代](YangJieOnFamilyEducation)
 - Thinking
+  
   - [Claude Shannon on creative thinking](ShannonOnCreativeThinking) 
 - Work
+  
   - [Rework](ReworkList)
